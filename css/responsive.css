@@ -1,0 +1,89 @@
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+    }
+
+    .header,
+    .footer {
+        text-align: center;
+        padding: 15px;
+    }
+
+    .nav {
+        display: block;
+        width: 100%;
+    }
+
+    .nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+
+    .newsroom-section {
+        padding: 0 20px;
+    }
+
+    .big-post img {
+        height: 240px;
+    }
+
+
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+
+
+@media (max-width: 768px) {
+    .meta-footer-menu {
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+        padding: 30px;
+        background-size: 30px 30px;
+    }
+
+    .follow-section {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .help-menu {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+
+    .news-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .big-post img {
+        height: 300px;
+    }
+
+
+    .footer-columns {
+        grid-template-columns: 1fr 1fr;
+    }
+}
